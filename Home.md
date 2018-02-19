@@ -1,4 +1,3 @@
-# React Native Simple Card View
 
 **A Medium post about this package**
 
